@@ -1,0 +1,28 @@
+{
+  "INTR_NOC_INIU": {
+    "inputs": [
+      {"name": "wptr_async"},
+      {"name": "pld_sync"},
+      {"name": "async_master_hub_tx_req"}
+    ],
+    "outputs": [
+      {"name": "node_id"},
+      {"name": "rptr_async"},
+      {"name": "rptr_sync"},
+      {"name": "async_master_hub_rx_req"}
+    ]
+  },
+  "INTR_NOC_TNIU": {
+    "inputs": [
+      {"name": "rptr_async"},
+      {"name": "rptr_sync"},
+      {"name": "async_master_hub_rx_req"}
+    ],
+    "outputs": [
+      {"name": "node_id"},
+      {"name": "wptr_async"},
+      {"name": "pld_sync"},
+      {"name": "async_master_hub_tx_req"}
+    ]
+  }
+}

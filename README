@@ -1,0 +1,4 @@
+1.修改*bus_template.json中 bus信号名
+2.修改check_sh.sh中传入的变量
+3.执行check_sh.sh
+4.终端输出结果概述，rpt中列出详情

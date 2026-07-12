@@ -1,0 +1,50 @@
+{
+  "STS_INIU": {
+    "inputs": [
+      {"name": "req_wptr_async"},
+      {"name": "req_pld_sync"},
+      {"name": "rsp_rptr_async"},
+      {"name": "rsp_rptr_sync"},
+      {"name": "dbg_timestamp_to_noc"},
+      {"name": "reserved_bits_to_noc"},
+      {"name": "dbg_sel_common_to_noc"}
+    ],
+    "outputs": [
+      {"name": "rsp_wptr_async"},
+      {"name": "rsp_pld_sync"},
+      {"name": "req_rptr_async"},
+      {"name": "req_rptr_sync"},
+      {"name": "dbg_data_to_noc"}
+    ]
+  },
+  "STS_TNIU": {
+    "inputs": [
+      {"name": "rsp_wptr_async"},
+      {"name": "rsp_pld_sync"},
+      {"name": "req_rptr_async"},
+      {"name": "req_rptr_sync"},
+      {"name": "dbg_data_to_noc"},
+      {"name": "noc_cti_trigin"},
+      {"name": "noc_cti_trigout_ack"},
+      {"name": "noc_ctm_channelin"},
+      {"name": "noc_ctm_channelout_ack"}
+    ],
+    "outputs": [
+      {"name": "req_wptr_async"},
+      {"name": "req_pld_sync"},
+      {"name": "rsp_rptr_async"},
+      {"name": "rsp_rptr_sync"},
+      {"name": "dbg_timestamp_to_noc"},
+      {"name": "reserved_bits_to_noc"},
+      {"name": "noc_cti_trigin_ack"},
+      {"name": "noc_cti_trigout"},
+      {"name": "noc_ctm_channelin_ack"},
+      {"name": "noc_ctm_channelout"},
+      {"name": "timing_bus1_noc"},
+      {"name": "timing_bus2_noc"},
+      {"name": "timing_bus3_noc"},
+      {"name": "dbg_sel_common_to_noc"},
+      {"name": "dbg_selen_to_noc"}
+    ]
+  }
+}

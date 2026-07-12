@@ -1,0 +1,1210 @@
+{
+  "status": "FAIL",
+  "template": "sts_bus_template.json",
+  "sys_discovery": {
+    "root": "../build_logic",
+    "patterns": [
+      "*_*niu_sys_wrap/*niu_sys_wrap.v"
+    ],
+    "files_found": 20
+  },
+  "noc": {
+    "summary": {
+      "files": 1,
+      "candidate_groups": 40,
+      "complete_groups": 40
+    },
+    "files": [
+      {
+        "side": "NOC",
+        "file": "/home/wangmin/workspace/lwnoc/lwnoc_network_demo/lwnoc_sts_noc_demo/build_logic/sts_soc_top_wrap/sts_soc_top_wrap.v",
+        "module": "sts_soc_top_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_gpuss0_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_mcuss_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_nocss1_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_npuss0_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_npuss1_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_periss_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_down_vdspss5_d_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_camera_ss_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_ddrss0_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_ddrss1_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_ddrss2_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_ddrss3_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_ddrss4_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_ddrss5_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_mipiss_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_nocss2_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_left_pcie_ethss_l_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_ddrss10_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_ddrss11_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_ddrss6_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_ddrss7_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_ddrss8_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_ddrss9_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_nocss3_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_right_npuss4_r_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_INIU",
+            "type_basis": "port-prefix",
+            "type_candidates": [
+              "STS_INIU",
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_aon_u_iniu_",
+            "matched": 12,
+            "expected": 12,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_cpuss_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_display_ss_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_gpuss1_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_nocss0_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_npuss2_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_npuss3_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_safetyss_aon_local_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_usb_dp_ufs_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_vdspss0_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_vdspss1_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_vdspss2_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_vdspss3_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_vdspss4_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          },
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "u_up_vpuss_u_tniu_",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      }
+    ]
+  },
+  "sys": {
+    "summary": {
+      "files": 20,
+      "candidate_groups": 20,
+      "complete_groups": 19
+    },
+    "files": [
+      {
+        "side": "SYS",
+        "file": "sts_aon_ss_iniu_sys_wrap/sts_aon_ss_iniu_sys_wrap.v",
+        "module": "sts_aon_ss_iniu_sys_wrap",
+        "status": "FAIL",
+        "error": null,
+        "groups": [
+          {
+            "status": "FAIL",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 13,
+            "expected": 24,
+            "missing": [
+              "noc_cti_trigin",
+              "noc_cti_trigout_ack",
+              "noc_ctm_channelin",
+              "noc_ctm_channelout_ack",
+              "noc_cti_trigin_ack",
+              "noc_cti_trigout",
+              "noc_ctm_channelin_ack",
+              "noc_ctm_channelout",
+              "timing_bus1_noc",
+              "timing_bus2_noc",
+              "timing_bus3_noc"
+            ],
+            "direction_errors": [
+              {
+                "signal": "rsp_wptr_async",
+                "port": "rsp_wptr_async",
+                "expected": "output",
+                "actual": "input"
+              },
+              {
+                "signal": "rsp_pld_sync",
+                "port": "rsp_pld_sync",
+                "expected": "output",
+                "actual": "input"
+              },
+              {
+                "signal": "req_rptr_async",
+                "port": "req_rptr_async",
+                "expected": "output",
+                "actual": "input"
+              },
+              {
+                "signal": "req_rptr_sync",
+                "port": "req_rptr_sync",
+                "expected": "output",
+                "actual": "input"
+              },
+              {
+                "signal": "dbg_data_to_noc",
+                "port": "dbg_data_to_noc",
+                "expected": "output",
+                "actual": "input"
+              },
+              {
+                "signal": "req_wptr_async",
+                "port": "req_wptr_async",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "req_pld_sync",
+                "port": "req_pld_sync",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "rsp_rptr_async",
+                "port": "rsp_rptr_async",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "rsp_rptr_sync",
+                "port": "rsp_rptr_sync",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "dbg_timestamp_to_noc",
+                "port": "dbg_timestamp_to_noc",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "reserved_bits_to_noc",
+                "port": "reserved_bits_to_noc",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "dbg_sel_common_to_noc",
+                "port": "dbg_sel_common_to_noc",
+                "expected": "input",
+                "actual": "output"
+              },
+              {
+                "signal": "dbg_selen_to_noc",
+                "port": "dbg_selen_to_noc",
+                "expected": "input",
+                "actual": "output"
+              }
+            ],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_aon_ss_tniu_sys_wrap/sts_aon_ss_tniu_sys_wrap.v",
+        "module": "sts_aon_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_camera_ss_tniu_sys_wrap/sts_camera_ss_tniu_sys_wrap.v",
+        "module": "sts_camera_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_cpu_ss_tniu_sys_wrap/sts_cpu_ss_tniu_sys_wrap.v",
+        "module": "sts_cpu_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_ddr_ss_tniu_sys_wrap/sts_ddr_ss_tniu_sys_wrap.v",
+        "module": "sts_ddr_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_display_ss_tniu_sys_wrap/sts_display_ss_tniu_sys_wrap.v",
+        "module": "sts_display_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_gpu_ss0_tniu_sys_wrap/sts_gpu_ss0_tniu_sys_wrap.v",
+        "module": "sts_gpu_ss0_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_gpu_ss1_tniu_sys_wrap/sts_gpu_ss1_tniu_sys_wrap.v",
+        "module": "sts_gpu_ss1_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_mcu_ss_tniu_sys_wrap/sts_mcu_ss_tniu_sys_wrap.v",
+        "module": "sts_mcu_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_mipi_ss_tniu_sys_wrap/sts_mipi_ss_tniu_sys_wrap.v",
+        "module": "sts_mipi_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_nocss0_tniu_sys_wrap/sts_nocss0_tniu_sys_wrap.v",
+        "module": "sts_nocss0_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_nocss1_tniu_sys_wrap/sts_nocss1_tniu_sys_wrap.v",
+        "module": "sts_nocss1_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_nocss2_tniu_sys_wrap/sts_nocss2_tniu_sys_wrap.v",
+        "module": "sts_nocss2_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_nocss3_tniu_sys_wrap/sts_nocss3_tniu_sys_wrap.v",
+        "module": "sts_nocss3_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_npu_ss_tniu_sys_wrap/sts_npu_ss_tniu_sys_wrap.v",
+        "module": "sts_npu_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_pcie_eth_ss_tniu_sys_wrap/sts_pcie_eth_ss_tniu_sys_wrap.v",
+        "module": "sts_pcie_eth_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_peri_ss_tniu_sys_wrap/sts_peri_ss_tniu_sys_wrap.v",
+        "module": "sts_peri_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_usb_dp_ufs_tniu_sys_wrap/sts_usb_dp_ufs_tniu_sys_wrap.v",
+        "module": "sts_usb_dp_ufs_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_vdsp_ss_tniu_sys_wrap/sts_vdsp_ss_tniu_sys_wrap.v",
+        "module": "sts_vdsp_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      },
+      {
+        "side": "SYS",
+        "file": "sts_vpu_ss_tniu_sys_wrap/sts_vpu_ss_tniu_sys_wrap.v",
+        "module": "sts_vpu_ss_tniu_sys_wrap",
+        "status": "PASS",
+        "error": null,
+        "groups": [
+          {
+            "status": "PASS",
+            "type": "STS_TNIU",
+            "type_basis": "signal-set",
+            "type_candidates": [
+              "STS_TNIU"
+            ],
+            "prefix": "",
+            "matched": 24,
+            "expected": 24,
+            "missing": [],
+            "direction_errors": [],
+            "possible_typos": [],
+            "possible_prefix_split": null
+          }
+        ]
+      }
+    ]
+  }
+}

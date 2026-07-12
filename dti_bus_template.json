@@ -1,0 +1,34 @@
+{
+  "DTI_INIU": {
+    "inputs": [
+      {"name": "req_wptr_async"},
+      {"name": "req_pld_sync"},
+      {"name": "rsp_rptr_async"},
+      {"name": "rsp_rptr_sync"},
+      {"name": "lp_hub_tx_req"}
+    ],
+    "outputs": [
+      {"name": "rsp_wptr_async"},
+      {"name": "rsp_pld_sync"},
+      {"name": "req_rptr_async"},
+      {"name": "req_rptr_sync"},
+      {"name": "lp_hub_rx_req"}
+    ]
+  },
+  "DTI_TNIU": {
+    "inputs": [
+      {"name": "rsp_wptr_async"},
+      {"name": "rsp_pld_sync"},
+      {"name": "req_rptr_async"},
+      {"name": "req_rptr_sync"},
+      {"name": "lp_hub_tx_req"}
+    ],
+    "outputs": [
+      {"name": "req_wptr_async"},
+      {"name": "req_pld_sync"},
+      {"name": "rsp_rptr_async"},
+      {"name": "rsp_rptr_sync"},
+      {"name": "lp_hub_rx_req"}
+    ]
+  }
+}

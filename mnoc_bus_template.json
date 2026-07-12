@@ -1,0 +1,56 @@
+{
+  "MNOC_INIU": {
+    "inputs": [
+      {"name": "rx_dat_rptr_async"},
+      {"name": "rx_dat_rptr_sync"},
+      {"name": "rx_rsp_rptr_async"},
+      {"name": "rx_rsp_rptr_sync"},
+      {"name": "tx_dat_pld_sync"},
+      {"name": "tx_dat_wptr_async"},
+      {"name": "tx_req_pld_sync"},
+      {"name": "tx_req_wptr_async"},
+      {"name": "lp_to_top_tx"},
+      {"name": "flow_ctrl_busy"}
+    ],
+    "outputs": [
+      {"name": "node_id"},
+      {"name": "rx_dat_pld_sync"},
+      {"name": "rx_dat_wptr_async"},
+      {"name": "rx_rsp_pld_sync"},
+      {"name": "rx_rsp_wptr_async"},
+      {"name": "tx_dat_rptr_async"},
+      {"name": "tx_dat_rptr_sync"},
+      {"name": "tx_req_rptr_async"},
+      {"name": "tx_req_rptr_sync"},
+      {"name": "lp_to_top_rx"},
+      {"name": "flow_ctrl_update"}
+    ]
+  },
+  "MNOC_TNIU": {
+    "inputs": [
+      {"name": "rx_dat_rptr_async"},
+      {"name": "rx_dat_rptr_sync"},
+      {"name": "rx_req_rptr_async"},
+      {"name": "rx_req_rptr_sync"},
+      {"name": "tx_dat_pld_sync"},
+      {"name": "tx_dat_wptr_async"},
+      {"name": "tx_rsp_pld_sync"},
+      {"name": "tx_rsp_wptr_async"},
+      {"name": "lp_to_top_async_bridge_tx"},
+      {"name": "lp_to_top_dfslv_tx"}
+    ],
+    "outputs": [
+      {"name": "node_id"},
+      {"name": "rx_dat_pld_sync"},
+      {"name": "rx_dat_wptr_async"},
+      {"name": "rx_req_pld_sync"},
+      {"name": "rx_req_wptr_async"},
+      {"name": "tx_dat_rptr_async"},
+      {"name": "tx_dat_rptr_sync"},
+      {"name": "tx_rsp_rptr_async"},
+      {"name": "tx_rsp_rptr_sync"},
+      {"name": "lp_to_top_async_bridge_rx"},
+      {"name": "lp_to_top_dfslv_rx"}
+    ]
+  }
+}

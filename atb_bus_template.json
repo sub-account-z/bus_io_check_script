@@ -1,0 +1,34 @@
+{
+  "ATB_INIU": {
+    "inputs": [
+      {"name": "wptr_async"},
+      {"name": "pld_sync"},
+      {"name": "lwnoc_tx_req"},
+      {"name": "afifo_slv_tx_req"}
+    ],
+    "outputs": [
+      {"name": "syncreq_level"},
+      {"name": "flush_req"},
+      {"name": "rptr_async"},
+      {"name": "rptr_sync"},
+      {"name": "lwnoc_rx_req"},
+      {"name": "afifo_slv_rx_req"}
+    ]
+  },
+  "ATB_TNIU": {
+    "inputs": [
+      {"name": "syncreq_level"},
+      {"name": "flush_req_level"},
+      {"name": "rptr_async"},
+      {"name": "rptr_sync"},
+      {"name": "lw_tx_req"},
+      {"name": "afifo_slv_tx_req"}
+    ],
+    "outputs": [
+      {"name": "wptr_async"},
+      {"name": "pld_sync"},
+      {"name": "lw_rx_req"},
+      {"name": "afifo_slv_rx_req"}
+    ]
+  }
+}
