@@ -123,6 +123,62 @@ class IoNameCheckTests(unittest.TestCase):
         self.assertEqual(sys_group["prefix"], "")
         self.assertEqual(sys_group["status"], "PASS")
 
+    def test_explicit_role_beats_incomplete_signal_inventory(self):
+        templates = self.templates()
+        path = self.write(
+            "ring.v",
+            """module ring(
+                input stsnoc_aonss_iniu_tx_req_wptr_async,
+                input stsnoc_aonss_iniu_tx_req_pld_sync,
+                output stsnoc_aonss_iniu_tx_req_rptr_sync,
+                input stsnoc_aonss_iniu_rx_req_wptr_async
+            ); endmodule""",
+        )
+        group = checker.analyze_file(path, "noc", "ring.v", templates)["groups"][0]
+        self.assertEqual((group["type"], group["type_basis"]),
+                         ("MNOC_INIU", "port-prefix"))
+
+        sys_side = self.write(
+            "aon_iniu_sys/aon_iniu_sys_side.sv",
+            """module aon_iniu_sys_side(
+                output tx_req_wptr_async,
+                output tx_req_pld_sync,
+                input tx_req_rptr_sync,
+                output rx_req_wptr_async
+            ); endmodule""",
+        )
+        sys_group = checker.analyze_file(
+            sys_side, "sys", "aon_iniu_sys/aon_iniu_sys_side.sv", templates
+        )["groups"][0]
+        self.assertEqual((sys_group["type"], sys_group["type_basis"]),
+                         ("MNOC_INIU", "module-or-file-name"))
+
+    def test_sts_aon_iniu_selen_is_checked_as_an_iniu_input(self):
+        templates = checker.load_templates(SCRIPT_DIR / "sts_bus_template.json")
+        path = self.write(
+            "sts_top.v",
+            """module sts_top(
+                input stsnoc_aonss_iniu_req_wptr_async,
+                input stsnoc_aonss_iniu_req_pld_sync,
+                input stsnoc_aonss_iniu_rsp_rptr_async,
+                input stsnoc_aonss_iniu_rsp_rptr_sync,
+                input stsnoc_aonss_iniu_dbg_timestamp_to_noc,
+                input stsnoc_aonss_iniu_reserved_bits_to_noc,
+                input stsnoc_aonss_iniu_dbg_sel_common_to_noc,
+                input stsnoc_aonss_iniu_dbg_selen_to_noc,
+                output stsnoc_aonss_iniu_rsp_wptr_async,
+                output stsnoc_aonss_iniu_rsp_pld_sync,
+                output stsnoc_aonss_iniu_req_rptr_async,
+                output stsnoc_aonss_iniu_req_rptr_sync,
+                output stsnoc_aonss_iniu_dbg_data_to_noc
+            ); endmodule""",
+        )
+        group = checker.analyze_file(path, "noc", "sts_top.v", templates)["groups"][0]
+        self.assertEqual((group["type"], group["type_basis"]),
+                         ("STS_INIU", "port-prefix"))
+        self.assertEqual((group["matched"], group["expected"]), (13, 13))
+        self.assertEqual(group["status"], "PASS")
+
     def test_ambiguous_type_is_not_guessed(self):
         path = self.write(
             "generic.sv",

@@ -307,6 +307,35 @@ def _resolve_type(
     group_count: int,
     templates: dict[str, BusTemplate],
 ) -> tuple[str | None, str, list[str]]:
+    # An explicit INIU/TNIU role in the port prefix is stronger evidence than
+    # an incomplete signal inventory.  Scoring the signal set first can turn a
+    # single missing template entry into a full bus misclassification.
+    prefix_matches = [
+        name
+        for name in templates
+        if any(
+            _context_matches_token(prefix, token)
+            for token in _type_tokens(name, templates)
+        )
+    ]
+    if len(prefix_matches) == 1:
+        return prefix_matches[0], "port-prefix", prefix_matches
+
+    # Sys-side wrappers commonly have no per-port prefix.  If the file/module
+    # names one unambiguous bus role, use that before signal-set scoring too.
+    if group_count == 1:
+        file_context = f"{module.name}/{display_path}"
+        file_matches = [
+            name
+            for name in templates
+            if any(
+                _context_matches_token(file_context, token)
+                for token in _type_tokens(name, templates)
+            )
+        ]
+        if len(file_matches) == 1:
+            return file_matches[0], "module-or-file-name", file_matches
+
     scores = {
         name: len(observed.intersection(template.signal_names))
         for name, template in templates.items()
@@ -316,26 +345,6 @@ def _resolve_type(
     if len(candidates) == 1:
         return candidates[0], "signal-set", candidates
 
-    prefix_matches = [
-        name
-        for name in candidates
-        if any(_context_matches_token(prefix, token) for token in _type_tokens(name, templates))
-    ]
-    if len(prefix_matches) == 1:
-        return prefix_matches[0], "port-prefix", candidates
-
-    if group_count == 1:
-        file_context = f"{module.name}/{display_path}"
-        file_matches = [
-            name
-            for name in candidates
-            if any(
-                _context_matches_token(file_context, token)
-                for token in _type_tokens(name, templates)
-            )
-        ]
-        if len(file_matches) == 1:
-            return file_matches[0], "module-or-file-name", candidates
     return None, "ambiguous", candidates
 
 
